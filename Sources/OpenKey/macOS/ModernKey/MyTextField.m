@@ -26,7 +26,7 @@
 
     if (!eventMonitor) {
       eventMonitor = [NSEvent
-          addLocalMonitorForEventsMatchingMask:NSKeyDownMask
+                      addLocalMonitorForEventsMatchingMask:NSEventMaskKeyDown
                                        handler:^(NSEvent *event) {
                                          self.LastKeyCode = event.keyCode;
                                          self.LastKeyChar =

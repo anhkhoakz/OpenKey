@@ -9,8 +9,8 @@
 #import "MacroViewController.h"
 #include "Engine.h"
 
-#define MACRO_ADD_TEXT @"Thêm"
-#define MACRO_EDIT_TEXT @"Sửa"
+#define MACRO_ADD_TEXT NSLocalizedString(@"Thêm", nil)
+#define MACRO_EDIT_TEXT NSLocalizedString(@"Sửa", nil)
 
 @interface MacroViewController ()
 
@@ -19,8 +19,10 @@
 @implementation MacroViewController{
     vector<vector<Uint32>> keys;
     vector<string> macroText;
-    vector<string> macroContent;
+    vector<string> macroContentList;
 }
+
+@synthesize macroContent = _macroContent;
 
 - (void)viewDidLoad {
     [super viewDidLoad];
@@ -33,11 +35,11 @@
     self.AutoCapsMacro.state = vAutoCapsMacro ? NSControlStateValueOn : NSControlStateValueOff;
     
     //load data
-    getAllMacro(keys, macroText, macroContent);
+    getAllMacro(keys, macroText, macroContentList);
 }
 
 -(void)saveAndReload {
-    getAllMacro(keys, macroText, macroContent);
+    getAllMacro(keys, macroText, macroContentList);
     [self.tableView reloadData];
     
     vector<Byte> macroData;
@@ -50,7 +52,7 @@
 
 - (IBAction)onDeleteMacro:(id)sender {
     if ([[self.macroName stringValue] compare:@""] == 0) {
-        [self showMessage:@"Bạn hãy chọn từ cần xoá!"];
+        [self showMessage:NSLocalizedString(@"Bạn hãy chọn từ cần xoá!", nil)];
         return;
     }
     string text = [[self.macroName stringValue] UTF8String];
@@ -64,7 +66,7 @@
 
 - (IBAction)onAddMacro:(id)sender {
     if ([[self.macroName stringValue] compare:@""] == 0 || [[self.macroContent stringValue] compare:@""] == 0) {
-        [self showMessage:@"Bạn hãy nhập từ cần gõ tắt!"];
+        [self showMessage:NSLocalizedString(@"Bạn hãy nhập từ cần gõ tắt!", nil)];
         return;
     }
     
@@ -80,22 +82,22 @@
 
 - (IBAction)onLoadFromFile:(id)sender {
     NSOpenPanel* openPanel = [NSOpenPanel openPanel];
-    [openPanel setMessage:@"Chọn file dữ liệu gõ tắt"];
+    [openPanel setMessage:NSLocalizedString(@"Chọn file dữ liệu gõ tắt", nil)];
     [openPanel setCanChooseFiles:YES];
     [openPanel setAllowsMultipleSelection:NO];
     [openPanel setCanChooseDirectories:NO];
     [openPanel setAllowedFileTypes:[NSArray arrayWithObjects:@"txt", nil]];
     [openPanel setExtensionHidden:NO];
-    [openPanel setNameFieldStringValue:@"OpenKeyMacro"];
+    [openPanel setNameFieldStringValue:NSLocalizedString(@"OpenKeyMacro", nil)];
     [openPanel makeKeyAndOrderFront:nil];
     [openPanel setLevel:NSStatusWindowLevel];
     if ([openPanel runModal] == NSModalResponseOK ) {
         NSAlert* alert = [[NSAlert alloc] init];
-        [alert setInformativeText:@"Bạn có muốn giữ lại các dữ liệu hiện tại không?"];
-        [alert addButtonWithTitle:@"Có"];
-        [alert addButtonWithTitle:@"Không"];
-        [alert setMessageText:@"Dữ liệu gõ tắt"];
-        [alert setAlertStyle:NSCriticalAlertStyle];
+        [alert setInformativeText:NSLocalizedString(@"Bạn có muốn giữ lại các dữ liệu hiện tại không?", nil)];
+        [alert addButtonWithTitle:NSLocalizedString(@"Có", nil)];
+        [alert addButtonWithTitle:NSLocalizedString(@"Không", nil)];
+        [alert setMessageText:NSLocalizedString(@"Dữ liệu gõ tắt", nil)];
+        [alert setAlertStyle:NSAlertStyleCritical];
         [alert beginSheetModalForWindow:self.view.window completionHandler:^(NSModalResponse returnCode) {
             readFromFile(openPanel.URL.path.UTF8String, returnCode == 1000);
             [self saveAndReload];
@@ -106,11 +108,11 @@
 - (IBAction)onExportToFile:(id)sender {
     NSSavePanel* savePanel = [NSSavePanel savePanel];
     savePanel.canCreateDirectories = YES;
-    [savePanel setMessage:@"Chọn nơi lưu dữ liệu gõ tắt"];
-    [savePanel setTitle:@"Chọn nơi lưu dữ liệu gõ tắt"];
+    [savePanel setMessage:NSLocalizedString(@"Chọn nơi lưu dữ liệu gõ tắt", nil)];
+    [savePanel setTitle:NSLocalizedString(@"Chọn nơi lưu dữ liệu gõ tắt", nil)];
     [savePanel setAllowedFileTypes:[NSArray arrayWithObjects:@"txt", nil]];
     [savePanel setExtensionHidden:NO];
-    [savePanel setNameFieldStringValue:@"OpenKeyMacro"];
+    [savePanel setNameFieldStringValue:NSLocalizedString(@"OpenKeyMacro", nil)];
     if ([savePanel runModal] == NSModalResponseOK) {
         saveToFile(savePanel.URL.path.UTF8String);
     }
@@ -119,9 +121,9 @@
 - (void)showMessage:(NSString*)msg {
     NSAlert* alert = [[NSAlert alloc] init];
     [alert setInformativeText:msg];
-    [alert addButtonWithTitle:@"OK"];
-    [alert setMessageText:@"Gõ tắt"];
-    [alert setAlertStyle:NSCriticalAlertStyle];
+    [alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
+    [alert setMessageText:NSLocalizedString(@"Gõ tắt", nil)];
+    [alert setAlertStyle:NSAlertStyleCritical];
     [alert beginSheetModalForWindow:self.view.window completionHandler:^(NSModalResponse returnCode) {
         
     }];
@@ -160,14 +162,14 @@
     } else if (tableColumn == tableView.tableColumns[1]) {
         cellId = @"ContentCell";
         v = [tableView makeViewWithIdentifier:cellId owner:self];
-        [v.textField setStringValue:[NSString stringWithUTF8String:macroContent[row].c_str()]];
+        [v.textField setStringValue:[NSString stringWithUTF8String:macroContentList[row].c_str()]];
     }
     return v;
 }
 
 - (BOOL)tableView:(NSTableView *)tableView shouldSelectRow:(NSInteger)row {
     [self.macroName setStringValue:[NSString stringWithUTF8String:macroText[row].c_str()]];
-    [self.macroContent setStringValue:[NSString stringWithUTF8String:macroContent[row].c_str()]];
+    [self.macroContent setStringValue:[NSString stringWithUTF8String:macroContentList[row].c_str()]];
     [self.buttonAdd setTitle:MACRO_EDIT_TEXT];
     return YES;
 }

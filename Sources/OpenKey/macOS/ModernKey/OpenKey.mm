@@ -557,7 +557,7 @@ extern "C" {
         
         NSNumber *keycode = [keyStringToKeyCodeMap objectForKey:lowercasedKeyString];
 
-        if (keycode) {
+        if (keycode != nil) {
             return [keycode intValue];
         }
         return fallback;
@@ -680,7 +680,6 @@ extern "C" {
                     if(![currentLanguage isLike:@"en"]){
                         return event;
                     }
-                    CFRelease(langRef);
                     CFRelease(isource);
                 }
             }
