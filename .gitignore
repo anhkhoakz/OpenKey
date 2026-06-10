@@ -1,7 +1,22 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
+﻿# OS
+.DS_Store
+Thumbs.db
 
+# IDE / Editor
+.vs/
+*.vcxproj.user
+*.suo
+*.sln.docstates
+
+# Xcode
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Build outputs
+Sources/OpenKey/macOS/build/
+
+# Windows build artifacts (VS)
 /Sources/OpenKey/win32/OpenKey/.vs/OpenKey
 /Sources/OpenKey/win32/OpenKey/x64/Debug
 /Sources/OpenKey/win32/OpenKey/x64/Release

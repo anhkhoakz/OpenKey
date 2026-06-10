@@ -1,0 +1,1484 @@
+MainSourceFile: ./Sources/OpenKey/engine/Engine.cpp
+Diagnostics[27]:
+  - DiagnosticName: "performance-enum-size"
+    DiagnosticMessage:
+      Message: "enum 'vKeyEvent' uses a larger base type ('unsigned int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size"
+      FilePath: ./Sources/OpenKey/engine/DataType.h
+      FileOffset: 313
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "performance-enum-size"
+    DiagnosticMessage:
+      Message: "enum 'vKeyEventState' uses a larger base type ('unsigned int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size"
+      FilePath: ./Sources/OpenKey/engine/DataType.h
+      FileOffset: 350
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "performance-enum-size"
+    DiagnosticMessage:
+      Message: "enum 'vKeyInputType' uses a larger base type ('unsigned int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size"
+      FilePath: ./Sources/OpenKey/engine/DataType.h
+      FileOffset: 411
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "performance-enum-size"
+    DiagnosticMessage:
+      Message: "enum 'HoolCodeState' uses a larger base type ('unsigned int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size"
+      FilePath: ./Sources/OpenKey/engine/DataType.h
+      FileOffset: 661
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-throwing-static-initialization"
+    DiagnosticMessage:
+      Message: initialization of 'charKeyCode' with static storage duration may throw an exception that cannot be caught
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 221
+      Replacements[0]:
+    Notes[1]:
+      - Message: possibly throwing constructor declared here
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__vector/vector.h
+        FileOffset: 10766
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-throwing-static-initialization"
+    DiagnosticMessage:
+      Message: initialization of 'breakCode' with static storage duration may throw an exception that cannot be caught
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 1217
+      Replacements[0]:
+    Notes[1]:
+      - Message: possibly throwing constructor declared here
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__vector/vector.h
+        FileOffset: 10766
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-throwing-static-initialization"
+    DiagnosticMessage:
+      Message: initialization of 'macroBreakCode' with static storage duration may throw an exception that cannot be caught
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 2694
+      Replacements[0]:
+    Notes[1]:
+      - Message: possibly throwing constructor declared here
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__vector/vector.h
+        FileOffset: 10766
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-diagnostic-deprecated-declarations"
+    DiagnosticMessage:
+      Message: "'wstring_convert<std::codecvt_utf8_utf16<wchar_t>>' is deprecated"
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 7671
+      Replacements[0]:
+    Notes[3]:
+      - Message: "'wstring_convert<std::codecvt_utf8_utf16<wchar_t>>' has been explicitly marked deprecated here"
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__locale_dir/wstring_convert.h
+        FileOffset: 1007
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 24878
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 23622
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-diagnostic-deprecated-declarations"
+    DiagnosticMessage:
+      Message: 'codecvt_utf8_utf16<wchar_t>' is deprecated
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 7692
+      Replacements[0]:
+    Notes[3]:
+      - Message: 'codecvt_utf8_utf16<wchar_t>' has been explicitly marked deprecated here
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/codecvt
+        FileOffset: 21989
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 24878
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 23622
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-throwing-static-initialization"
+    DiagnosticMessage:
+      Message: initialization of 'converter' with static storage duration may throw an exception that cannot be caught
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 7721
+      Replacements[0]:
+    Notes[1]:
+      - Message: possibly throwing constructor declared here
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__locale_dir/wstring_convert.h
+        FileOffset: 1538
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-branch-clone"
+    DiagnosticMessage:
+      Message: repeated branch body in conditional chain
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 12388
+      Replacements[0]:
+    Notes[2]:
+      - Message: end of the original
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 12429
+        Replacements[0]:
+      - Message: clone 1 starts here
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 12667
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'insertKey' of similar type ('const bool &') are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 14451
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,14451,69
+    Notes[2]:
+      - Message: the first parameter in the range is 'isCaps'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 14463
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,14463,6
+      - Message: the last parameter in the range is 'isCheckSpelling'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 14498
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,14498,15
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'saveWord' of convertible types are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 16558
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,16558,39
+    Notes[4]:
+      - Message: the first parameter in the range is 'keyCode'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 16572
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,16572,7
+      - Message: the last parameter in the range is 'count'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 16592
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,16592,5
+      - Message: ""
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 16558
+        Replacements[0]:
+      - Message: "'const Uint32 &' and 'const int &' may be implicitly converted: 'const Uint32 &' (as 'unsigned int') -> 'const int &' (as 'int'), 'const int &' (as 'int') -> 'const Uint32 &' (as 'unsigned int')"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 16581
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-analyzer-security.ArrayBound"
+    DiagnosticMessage:
+      Message: Out of bound access to memory preceding 'TypingWord'
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 18324
+      Replacements[0]:
+    Notes[61]:
+      - Message: expanded from macro 'CHR'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3020
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34252
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_KEY_Z'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3308
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3308,39
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34248
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_LEFT_BRACKET
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34370
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,34370,24
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34366
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_RIGHT_BRACKET
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34490
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,34490,25
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34486
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34628
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_KEY_D'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3372
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3372,38
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34624
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 4755
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,4755,18
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 4775
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5007
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5007,10
+      - Message: Left side of '&&' is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5007
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 18
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5089,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 19
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5111
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5111,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 20
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5133
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5133,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 23
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5176
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5176,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 21
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5198
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5198,18
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35271
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36237
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36237,10
+      - Message: Taking true branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36233
+        Replacements[0]:
+      - Message: Assuming 'i' is < 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36284
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36284,6
+      - Message: Loop condition is false. Execution continues on line 1257
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36263
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36433
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36433,10
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36432
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_7
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36502,13
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+      - Message: Assuming 'data' is equal to KEY_8
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36519
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36519,13
+      - Message: '?' condition is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+      - Message: Assuming the condition is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36765
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36765,18
+      - Message: Loop condition is true.  Entering loop body
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36753
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36800
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36800,26
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36796
+        Replacements[0]:
+      - Message: Calling 'checkCorrectVowel'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36869
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36869,38
+      - Message: '_index' is < 2
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18059
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,18059,6
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18071
+        Replacements[0]:
+      - Message: Assuming 'j' is >= 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18225
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,18225,6
+      - Message: Loop condition is true.  Entering loop body
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18188
+        Replacements[0]:
+      - Message: Assuming 'vQuickEndConsonant' is 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18267
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,18267,18
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18267
+        Replacements[0]:
+      - Message: "Access of 'unsigned int' element in 'TypingWord' at negative index -1"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18324
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'CHR'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3020
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,3020,17
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-branch-clone"
+    DiagnosticMessage:
+      Message: repeated branch body in conditional chain
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 18636
+      Replacements[0]:
+    Notes[2]:
+      - Message: end of the original
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18667
+        Replacements[0]:
+      - Message: clone 1 starts here
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 18728
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-narrowing-conversions"
+    DiagnosticMessage:
+      Message: "narrowing conversion from 'Uint32' (aka 'unsigned int') to signed type 'int' is implementation-defined"
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 18957
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-switch-missing-default-case"
+    DiagnosticMessage:
+      Message: "switching on non-enum value without default case may not cover all cases"
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 19036
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-switch-missing-default-case"
+    DiagnosticMessage:
+      Message: "switching on non-enum value without default case may not cover all cases"
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 19371
+      Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-branch-clone"
+    DiagnosticMessage:
+      Message: repeated branch body in conditional chain
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 22329
+      Replacements[0]:
+    Notes[2]:
+      - Message: end of the original
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 22380
+        Replacements[0]:
+      - Message: clone 1 starts here
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 22770
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-branch-clone"
+    DiagnosticMessage:
+      Message: repeated branch body in conditional chain
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 22660
+      Replacements[0]:
+    Notes[2]:
+      - Message: end of the original
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 22716
+        Replacements[0]:
+      - Message: clone 1 starts here
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 22879
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'insertMark' of convertible types are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 25939
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,25939,49
+    Notes[4]:
+      - Message: the first parameter in the range is 'markMask'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 25953
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,25953,8
+      - Message: the last parameter in the range is 'canModifyFlag'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 25975
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,25975,13
+      - Message: ""
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 25939
+        Replacements[0]:
+      - Message: "'const Uint32 &' and 'const bool &' may be implicitly converted: 'const Uint32 &' (as 'unsigned int') -> 'const bool &' (as 'bool'), 'const bool &' (as 'bool') -> 'const Uint32 &' (as 'unsigned int')"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 25963
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'insertD' of convertible types are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 27179
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,27179,38
+    Notes[4]:
+      - Message: the first parameter in the range is 'data'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27193
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,27193,4
+      - Message: the last parameter in the range is 'isCaps'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27211
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,27211,6
+      - Message: ""
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27179
+        Replacements[0]:
+      - Message: "'const Uint16 &' and 'const bool &' may be implicitly converted: 'const Uint16 &' (as 'unsigned short') -> 'const bool &' (as 'bool'), 'const bool &' (as 'bool') -> 'const Uint16 &' (as 'unsigned short')"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27199
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'insertAOE' of convertible types are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 27859
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,27859,38
+    Notes[4]:
+      - Message: the first parameter in the range is 'data'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27873
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,27873,4
+      - Message: the last parameter in the range is 'isCaps'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27891
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,27891,6
+      - Message: ""
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27859
+        Replacements[0]:
+      - Message: "'const Uint16 &' and 'const bool &' may be implicitly converted: 'const Uint16 &' (as 'unsigned short') -> 'const bool &' (as 'bool'), 'const bool &' (as 'bool') -> 'const Uint16 &' (as 'unsigned short')"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 27879
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "bugprone-easily-swappable-parameters"
+    DiagnosticMessage:
+      Message: 2 adjacent parameters of 'insertW' of convertible types are easily swapped by mistake
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 28797
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        ./Sources/OpenKey/engine/Engine.cpp,28797,38
+    Notes[4]:
+      - Message: the first parameter in the range is 'data'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 28811
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,28811,4
+      - Message: the last parameter in the range is 'isCaps'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 28829
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,28829,6
+      - Message: ""
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 28797
+        Replacements[0]:
+      - Message: "'const Uint16 &' and 'const bool &' may be implicitly converted: 'const Uint16 &' (as 'unsigned short') -> 'const bool &' (as 'bool'), 'const bool &' (as 'bool') -> 'const Uint16 &' (as 'unsigned short')"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 28817
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-analyzer-security.ArrayBound"
+    DiagnosticMessage:
+      Message: Out of bound access to memory preceding 'TypingWord'
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 32610
+      Replacements[0]:
+    Notes[61]:
+      - Message: expanded from macro 'CHR'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3020
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34252
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_KEY_Z'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3308
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3308,39
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34248
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_LEFT_BRACKET
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34370
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,34370,24
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34366
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_RIGHT_BRACKET
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34490
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,34490,25
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34486
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34628
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_KEY_D'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3372
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3372,38
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 34624
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 4755
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,4755,18
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 4775
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5007
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5007,10
+      - Message: Left side of '&&' is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5007
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 18
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5089,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 19
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5111
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5111,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 20
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5133
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5133,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 23
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5176
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5176,18
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5089
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 21
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35275
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_MARK_KEY'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 5198
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,5198,18
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 35271
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36237
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36237,10
+      - Message: Taking true branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36233
+        Replacements[0]:
+      - Message: Assuming 'i' is < 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36284
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36284,6
+      - Message: Loop condition is false. Execution continues on line 1257
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36263
+        Replacements[0]:
+      - Message: 'vInputType' is equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36433
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36433,10
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36432
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_7
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36502,13
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_8
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36519
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36519,13
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36502
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_6
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36598
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36598,13
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36598
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36765
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,36765,18
+      - Message: Loop condition is false. Execution continues on line 1296
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 36753
+        Replacements[0]:
+      - Message: 'isChanged' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37615
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,37615,9
+      - Message: Taking true branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37610
+        Replacements[0]:
+      - Message: Assuming 'data' is equal to KEY_W
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37636
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,37636,13
+      - Message: Left side of '&&' is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37636
+        Replacements[0]:
+      - Message: 'vInputType' is not equal to vSimpleTelex1
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37653
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,37653,10
+      - Message: Taking true branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37632
+        Replacements[0]:
+      - Message: Calling 'checkForStandaloneChar'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 37690
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,37690,43
+      - Message: "Access of 'unsigned int' element in 'TypingWord' at negative index -1"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 32610
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'CHR'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3020
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,3020,17
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-analyzer-security.ArrayBound"
+    DiagnosticMessage:
+      Message: Out of bound access to memory around 'ProcessingChar'
+      FilePath: ./Sources/OpenKey/engine/Engine.cpp
+      FileOffset: 47452
+      Replacements[0]:
+      Ranges[1]{FilePath,FileOffset,Length}:
+        "",0,0
+    Notes[81]:
+      - Message: expanded from macro 'IS_KEY_D'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3372
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3372,26
+      - Message: Assuming 'capsStatus' is not equal to 1
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41796
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,41796,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41796
+        Replacements[0]:
+      - Message: Assuming 'capsStatus' is not equal to 2
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41837
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,41837,15
+      - Message: Assuming 'data' is not equal to 18
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,5961,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 19
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5980
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,5980,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 20
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5999
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,5999,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 21
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6018
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6018,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 23
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6050
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6050,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 22
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6069
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6069,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 26
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6088
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6088,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 28
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6107
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6107,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 25
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6139
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6139,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 5961
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to 29
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41876
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_NUMBER_KEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 6158
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,6158,15
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41896
+        Replacements[0]:
+      - Message: Assuming 'otherControlKey' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41919
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,41919,15
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41875
+        Replacements[0]:
+      - Message: Left side of '||' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41875
+        Replacements[0]:
+      - Message: Assuming '_index' is not equal to 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41980
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,41980,11
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 41992
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_SPACE
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 44125
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,44125,17
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 44121
+        Replacements[0]:
+      - Message: Assuming 'data' is not equal to KEY_DELETE
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 45314
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,45314,18
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 45310
+        Replacements[0]:
+      - Message: Assuming 'willTempOffEngine' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46554
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,46554,17
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46550
+        Replacements[0]:
+      - Message: Assuming 'spaceCount' is <= 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46645
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,46645,14
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46641
+        Replacements[0]:
+      - Message: Assuming the condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46842
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,46842,22
+      - Message: Taking false branch
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46838
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is not equal to vTelex
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3122
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,3122,20
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3122
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is not equal to vVNI
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3724
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,3724,18
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 3724
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is not equal to vSimpleTelex1
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 4156
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,4156,27
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 4156
+        Replacements[0]:
+      - Message: Assuming 'vInputType' is not equal to vSimpleTelex2
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 4754
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/DataType.h,4754,27
+      - Message: '?' condition is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46955
+        Replacements[0]:
+      - Message: expanded from macro 'IS_SPECIALKEY'
+        FilePath: ./Sources/OpenKey/engine/DataType.h
+        FileOffset: 4754
+        Replacements[0]:
+      - Message: Left side of '||' is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 46975
+        Replacements[0]:
+      - Message: Assuming 'vQuickTelex' is 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 47020
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,47020,11
+      - Message: Left side of '&&' is false
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 47032
+        Replacements[0]:
+      - Message: Assuming 'vFreeMark' is 0
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 47437
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,47437,10
+      - Message: Left side of '&&' is true
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 47437
+        Replacements[0]:
+      - Message: "Access of 'ProcessingChar' at a negative or overflowing index, while it holds only 4 'unsigned short[11]' elements"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 47452
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          "",0,0
+      - Message: expanded from macro 'IS_KEY_D'
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 3372
+        Replacements[0]:
+        Ranges[1]{FilePath,FileOffset,Length}:
+          ./Sources/OpenKey/engine/Engine.cpp,3372,26
+    Level: Warning
+    BuildDirectory: .
+  - DiagnosticName: "clang-diagnostic-deprecated-declarations"
+    DiagnosticMessage:
+      Message: "'wstring_convert<std::codecvt_utf8_utf16<wchar_t>>' is deprecated"
+      FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__locale_dir/wstring_convert.h
+      FileOffset: 7196
+      Replacements[0]:
+    Notes[5]:
+      - Message: "in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>>::to_bytes' requested here"
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__locale_dir/wstring_convert.h
+        FileOffset: 3006
+        Replacements[0]:
+      - Message: "in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>>::to_bytes' requested here"
+        FilePath: ./Sources/OpenKey/engine/Engine.cpp
+        FileOffset: 7890
+        Replacements[0]:
+      - Message: "'wstring_convert<std::codecvt_utf8_utf16<wchar_t>>' has been explicitly marked deprecated here"
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__locale_dir/wstring_convert.h
+        FileOffset: 1007
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 24878
+        Replacements[0]:
+      - Message: expanded from macro '_LIBCPP_DEPRECATED'
+        FilePath: /opt/homebrew/Cellar/llvm/22.1.7/bin/../include/c++/v1/__config
+        FileOffset: 23622
+        Replacements[0]:
+    Level: Warning
+    BuildDirectory: .

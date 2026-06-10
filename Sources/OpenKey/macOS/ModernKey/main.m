@@ -6,7 +6,9 @@
 //  Copyright © 2019 Tuyen Mai. All rights reserved.
 //
 
-#import "ViewController.h"
 #import <Cocoa/Cocoa.h>
+#import "ViewController.h"
 
-int main(int argc, const char *argv[]) { return NSApplicationMain(argc, argv); }
+int main(int argc, const char * argv[]) {
+    return NSApplicationMain(argc, argv);
+}
