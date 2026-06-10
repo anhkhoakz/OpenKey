@@ -132,7 +132,7 @@ static CFRunLoopSourceRef runLoopSource;
   NSAlert *alert = [[NSAlert alloc] init];
   [alert setMessageText:msg];
   [alert setInformativeText:subMsg];
-  [alert addButtonWithTitle:@"OK"];
+  [alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
   if (window) {
     [alert beginSheetModalForWindow:window
                   completionHandler:^(NSModalResponse returnCode){

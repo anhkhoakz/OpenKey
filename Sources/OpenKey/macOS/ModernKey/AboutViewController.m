@@ -57,14 +57,14 @@
 
 - (IBAction)onCheckNewVersion:(id)sender {
 
-  self.CheckNewVersionButton.title = @"Đang kiểm tra...";
+  self.CheckNewVersionButton.title = NSLocalizedString(@"Đang kiểm tra...", nil);
   self.CheckNewVersionButton.enabled = false;
 
   [OpenKeyManager checkNewVersion:self.view.window
                      callbackFunc:^{
                        self.CheckNewVersionButton.enabled = true;
                        self.CheckNewVersionButton.title =
-                           @"Kiểm tra bản mới...";
+                           NSLocalizedString(@"Kiểm tra bản mới...", nil);
                      }];
 }
 

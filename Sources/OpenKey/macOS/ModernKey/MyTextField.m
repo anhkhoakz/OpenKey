@@ -45,7 +45,7 @@
 
 - (void)textDidChange:(NSNotification *)notification {
   if (self.LastKeyCode == kVK_Space) {
-    [self setStringValue:@"Space"];
+    [self setStringValue:NSLocalizedString(@"Space", nil)];
     [self.Parent onMyTextFieldKeyChange:kVK_Space character:kVK_Space];
   } else if (self.LastKeyCode == kVK_Delete ||
              self.LastKeyCode == kVK_ForwardDelete) {
@@ -61,7 +61,7 @@
 
 - (void)setTextByChar:(unsigned short)chr {
   if (chr == kVK_Space) {
-    [self setStringValue:@"Space"];
+    [self setStringValue:NSLocalizedString(@"Space", nil)];
   } else if (chr == 0xFE) {
     [self setStringValue:@""];
   } else {

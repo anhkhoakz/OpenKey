@@ -562,9 +562,9 @@ extern int vPerformLayoutCompat;
 - (IBAction)onDefaultConfig:(id)sender {
   NSAlert *alert = [[NSAlert alloc] init];
   [alert
-      setMessageText:@"Bạn có chắc chắn muốn thiết lập lại cấu hình mặc định?"];
-  [alert addButtonWithTitle:@"Có"];
-  [alert addButtonWithTitle:@"Không"];
+      setMessageText:NSLocalizedString(@"Bạn có chắc chắn muốn thiết lập lại cấu hình mặc định?", nil)];
+  [alert addButtonWithTitle:NSLocalizedString(@"Có", nil)];
+  [alert addButtonWithTitle:NSLocalizedString(@"Không", nil)];
   [alert beginSheetModalForWindow:self.view.window
                 completionHandler:^(NSModalResponse returnCode) {
                   if (returnCode == 1000) {
@@ -603,14 +603,14 @@ extern int vPerformLayoutCompat;
 }
 
 - (IBAction)onCheckNewVersionButton:(id)sender {
-  self.CheckNewVersionButton.title = @"Đang kiểm tra...";
+  self.CheckNewVersionButton.title = NSLocalizedString(@"Đang kiểm tra...", nil);
   self.CheckNewVersionButton.enabled = false;
 
   [OpenKeyManager checkNewVersion:self.view.window
                      callbackFunc:^{
                        self.CheckNewVersionButton.enabled = true;
                        self.CheckNewVersionButton.title =
-                           @"Kiểm tra bản mới...";
+                           NSLocalizedString(@"Kiểm tra bản mới...", nil);
                      }];
 }
 

@@ -11,6 +11,7 @@
 #import "OpenKeyManager.h"
 #import "ViewController.h"
 #import <AppKit/AppKit.h>
+#import "ModernKey-Swift.h"
 #import <Carbon/Carbon.h>
 #import <Cocoa/Cocoa.h>
 #import <ServiceManagement/ServiceManagement.h>
@@ -90,12 +91,11 @@ extern bool convertToolDontAlertWhenCompleted;
 
 - (void)askPermission {
   NSAlert *alert = [[NSAlert alloc] init];
-  [alert setMessageText:[NSString stringWithFormat:@"OpenKey cần bạn cấp quyền "
-                                                   @"để có thể hoạt động!"]];
-  [alert setInformativeText:@"Vui lòng chạy lại ứng dụng sau khi cấp quyền."];
+  [alert setMessageText:NSLocalizedString(@"OpenKey cần bạn cấp quyền để có thể hoạt động!", nil)];
+  [alert setInformativeText:NSLocalizedString(@"Vui lòng chạy lại ứng dụng sau khi cấp quyền.", nil)];
 
-  [alert addButtonWithTitle:@"Không"];
-  [alert addButtonWithTitle:@"Cấp quyền"];
+  [alert addButtonWithTitle:NSLocalizedString(@"Không", nil)];
+  [alert addButtonWithTitle:NSLocalizedString(@"Cấp quyền", nil)];
 
   [alert.window makeKeyAndOrderFront:nil];
   [alert.window setLevel:NSStatusWindowLevel];
@@ -193,57 +193,57 @@ extern bool convertToolDontAlertWhenCompleted;
   theMenu = [[NSMenu alloc] initWithTitle:@""];
   [theMenu setAutoenablesItems:NO];
 
-  menuInputMethod = [theMenu addItemWithTitle:@"Bật Tiếng Việt"
+  menuInputMethod = [theMenu addItemWithTitle:NSLocalizedString(@"Bật Tiếng Việt", nil)
                                        action:@selector(onInputMethodSelected)
                                 keyEquivalent:@""];
   [theMenu addItem:[NSMenuItem separatorItem]];
-  NSMenuItem *menuInputType = [theMenu addItemWithTitle:@"Kiểu gõ"
+  NSMenuItem *menuInputType = [theMenu addItemWithTitle:NSLocalizedString(@"Kiểu gõ", nil)
                                                  action:nil
                                           keyEquivalent:@""];
 
   [theMenu addItem:[NSMenuItem separatorItem]];
 
-  mnuUnicode = [theMenu addItemWithTitle:@"Unicode dựng sẵn"
+  mnuUnicode = [theMenu addItemWithTitle:NSLocalizedString(@"Unicode dựng sẵn", nil)
                                   action:@selector(onCodeSelected:)
                            keyEquivalent:@""];
   mnuUnicode.tag = 0;
-  mnuTCVN = [theMenu addItemWithTitle:@"TCVN3 (ABC)"
+  mnuTCVN = [theMenu addItemWithTitle:NSLocalizedString(@"TCVN3 (ABC)", nil)
                                action:@selector(onCodeSelected:)
                         keyEquivalent:@""];
   mnuTCVN.tag = 1;
-  mnuVNIWindows = [theMenu addItemWithTitle:@"VNI Windows"
+  mnuVNIWindows = [theMenu addItemWithTitle:NSLocalizedString(@"VNI Windows", nil)
                                      action:@selector(onCodeSelected:)
                               keyEquivalent:@""];
   mnuVNIWindows.tag = 2;
-  NSMenuItem *menuCode = [theMenu addItemWithTitle:@"Bảng mã khác"
+  NSMenuItem *menuCode = [theMenu addItemWithTitle:NSLocalizedString(@"Bảng mã khác", nil)
                                             action:nil
                                      keyEquivalent:@""];
 
   [theMenu addItem:[NSMenuItem separatorItem]];
 
-  [theMenu addItemWithTitle:@"Công cụ chuyển mã..."
-                     action:@selector(onConvertTool)
-              keyEquivalent:@""];
-  mnuQuickConvert = [theMenu addItemWithTitle:@"Chuyển mã nhanh"
+  [theMenu addItemWithTitle:NSLocalizedString(@"Công cụ chuyển mã...", nil)
+                   action:@selector(onConvertTool)
+            keyEquivalent:@""];
+  mnuQuickConvert = [theMenu addItemWithTitle:NSLocalizedString(@"Chuyển mã nhanh", nil)
                                        action:@selector(onQuickConvert)
                                 keyEquivalent:@""];
 
   [theMenu addItem:[NSMenuItem separatorItem]];
 
-  [theMenu addItemWithTitle:@"Bảng điều khiển..."
-                     action:@selector(onControlPanelSelected)
-              keyEquivalent:@""];
-  [theMenu addItemWithTitle:@"Gõ tắt..."
-                     action:@selector(onMacroSelected)
-              keyEquivalent:@""];
-  [theMenu addItemWithTitle:@"Giới thiệu"
-                     action:@selector(onAboutSelected)
-              keyEquivalent:@""];
+  [theMenu addItemWithTitle:NSLocalizedString(@"Bảng điều khiển...", nil)
+                   action:@selector(onControlPanelSelected)
+            keyEquivalent:@""];
+  [theMenu addItemWithTitle:NSLocalizedString(@"Gõ tắt...", nil)
+                   action:@selector(onMacroSelected)
+            keyEquivalent:@""];
+  [theMenu addItemWithTitle:NSLocalizedString(@"Giới thiệu", nil)
+                   action:@selector(onAboutSelected)
+            keyEquivalent:@""];
   [theMenu addItem:[NSMenuItem separatorItem]];
 
-  [theMenu addItemWithTitle:@"Thoát"
-                     action:@selector(terminate:)
-              keyEquivalent:@"q"];
+  [theMenu addItemWithTitle:NSLocalizedString(@"Thoát", nil)
+                   action:@selector(terminate:)
+            keyEquivalent:@"q"];
 
   [self setInputTypeMenu:menuInputType];
   [self setCodeMenu:menuCode];
@@ -290,9 +290,9 @@ extern bool convertToolDontAlertWhenCompleted;
       [hotKey appendFormat:@"%c", k];
   }
   [mnuQuickConvert
-      setTitle:hasAdd ? [NSString stringWithFormat:@"Chuyển mã nhanh - [%@]",
+      setTitle:hasAdd ? [NSString stringWithFormat:NSLocalizedString(@"Chuyển mã nhanh - [%@]", nil),
                                                    [hotKey uppercaseString]]
-                      : @"Chuyển mã nhanh"];
+                       : NSLocalizedString(@"Chuyển mã nhanh", nil)];
 }
 
 - (void)loadDefaultConfig {
@@ -399,19 +399,19 @@ extern bool convertToolDontAlertWhenCompleted;
   // sub for Kieu Go
   NSMenu *sub = [[NSMenu alloc] initWithTitle:@""];
   [sub setAutoenablesItems:NO];
-  mnuTelex = [sub addItemWithTitle:@"Telex"
+  mnuTelex = [sub addItemWithTitle:NSLocalizedString(@"Telex", nil)
                             action:@selector(onInputTypeSelected:)
                      keyEquivalent:@""];
   mnuTelex.tag = 0;
-  mnuVNI = [sub addItemWithTitle:@"VNI"
+  mnuVNI = [sub addItemWithTitle:NSLocalizedString(@"VNI", nil)
                           action:@selector(onInputTypeSelected:)
                    keyEquivalent:@""];
   mnuVNI.tag = 1;
-  mnuSimpleTelex1 = [sub addItemWithTitle:@"Simple Telex 1"
+  mnuSimpleTelex1 = [sub addItemWithTitle:NSLocalizedString(@"Simple Telex 1", nil)
                                    action:@selector(onInputTypeSelected:)
                             keyEquivalent:@""];
   mnuSimpleTelex1.tag = 2;
-  mnuSimpleTelex2 = [sub addItemWithTitle:@"Simple Telex 2"
+  mnuSimpleTelex2 = [sub addItemWithTitle:NSLocalizedString(@"Simple Telex 2", nil)
                                    action:@selector(onInputTypeSelected:)
                             keyEquivalent:@""];
   mnuSimpleTelex2.tag = 3;
@@ -422,11 +422,11 @@ extern bool convertToolDontAlertWhenCompleted;
   // sub for Code
   NSMenu *sub = [[NSMenu alloc] initWithTitle:@""];
   [sub setAutoenablesItems:NO];
-  mnuUnicodeComposite = [sub addItemWithTitle:@"Unicode tổ hợp"
+  mnuUnicodeComposite = [sub addItemWithTitle:NSLocalizedString(@"Unicode tổ hợp", nil)
                                        action:@selector(onCodeSelected:)
                                 keyEquivalent:@""];
   mnuUnicodeComposite.tag = 3;
-  mnuVietnameseLocaleCP1258 = [sub addItemWithTitle:@"Vietnamese Locale CP 1258"
+  mnuVietnameseLocaleCP1258 = [sub addItemWithTitle:NSLocalizedString(@"Vietnamese Locale CP 1258", nil)
                                              action:@selector(onCodeSelected:)
                                       keyEquivalent:@""];
   mnuVietnameseLocaleCP1258.tag = 4;
