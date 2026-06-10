@@ -15,7 +15,7 @@ Uint16 douKey[][2] = {
     {KEY_E, 0xEA}  // e -> ê
 };
 
-map<Uint16, vector<vector<Uint16>>> _vowel = {
+map<Uint16, vector<vector<Uint16>>> vowel = {
     {KEY_A,
      {
          {KEY_A, KEY_N, KEY_G},
@@ -96,7 +96,7 @@ map<Uint16, vector<vector<Uint16>>> _vowel = {
       {KEY_O},
       {KEY_U, KEY_U}}}};
 
-map<Uint16, vector<vector<Uint32>>> _vowelCombine = {
+map<Uint16, vector<vector<Uint32>>> vowelCombine = {
     {KEY_A,
      {
          // fist elem can has end consonant or not
@@ -165,7 +165,7 @@ map<Uint16, vector<vector<Uint32>>> _vowelCombine = {
          {1, KEY_Y, KEY_E | TONE_MASK},
      }}};
 
-vector<vector<Uint16>> _consonantD = {
+vector<vector<Uint16>> consonantD = {
     {KEY_D, KEY_E, KEY_N, KEY_H},
     {KEY_D, KEY_E, KEY_H | END_CONSONANT_MASK},
     {KEY_D, KEY_E, KEY_N, KEY_G},
@@ -251,7 +251,7 @@ vector<vector<Uint16>> _consonantD = {
 
     {KEY_D}};
 
-map<Uint16, vector<vector<Uint16>>> _vowelForMark = {
+map<Uint16, vector<vector<Uint16>>> vowelForMark = {
     {KEY_A,
      {
          {KEY_A, KEY_N, KEY_G},
@@ -341,7 +341,7 @@ map<Uint16, vector<vector<Uint16>>> _vowelForMark = {
       {KEY_U}}},
     {KEY_Y, {{KEY_Y}}}};
 
-vector<vector<Uint16>> _consonantTable = {
+vector<vector<Uint16>> consonantTable = {
     {KEY_N, KEY_G, KEY_H},
     {KEY_P, KEY_H},
     {KEY_T, KEY_H},
@@ -377,7 +377,7 @@ vector<vector<Uint16>> _consonantTable = {
     {KEY_J | END_CONSONANT_MASK},
 };
 
-vector<vector<Uint16>> _endConsonantTable = {
+vector<vector<Uint16>> endConsonantTable = {
     {KEY_T},
     {KEY_P},
     {KEY_C},
@@ -391,22 +391,22 @@ vector<vector<Uint16>> _endConsonantTable = {
     {KEY_N, KEY_G},
 };
 
-vector<Uint16> _standaloneWbad = {KEY_W, KEY_E, KEY_Y, KEY_F,
+vector<Uint16> standaloneWbad = {KEY_W, KEY_E, KEY_Y, KEY_F,
                                   KEY_J, KEY_K, KEY_Z};
 
-vector<vector<Uint16>> _doubleWAllowed = {
+vector<vector<Uint16>> doubleWAllowed = {
     {KEY_T, KEY_R}, {KEY_T, KEY_H}, {KEY_C, KEY_H},
     {KEY_N, KEY_H}, {KEY_N, KEY_G}, {KEY_K, KEY_H},
     {KEY_G, KEY_I}, {KEY_P, KEY_H}, {KEY_G, KEY_H},
 };
 
-map<Uint16, vector<Uint16>> _quickStartConsonant = {
+map<Uint16, vector<Uint16>> quickStartConsonant = {
     {KEY_F, {KEY_P, KEY_H}},
     {KEY_J, {KEY_G, KEY_I}},
     {KEY_W, {KEY_Q, KEY_U}},
 };
 
-map<Uint16, vector<Uint16>> _quickEndConsonant = {
+map<Uint16, vector<Uint16>> quickEndConsonant = {
     {KEY_G, {KEY_N, KEY_G}},
     {KEY_H, {KEY_N, KEY_H}},
     {KEY_K, {KEY_C, KEY_H}},
@@ -419,7 +419,7 @@ map<Uint16, vector<Uint16>> _quickEndConsonant = {
  * 3: Unicode Compound
  * 4: Vietnamese Locale CP 1258
  */
-map<Uint32, vector<Uint16>> _codeTable[] = {
+map<Uint32, vector<Uint16>> codeTable[] = {
     {
         //{keyCode, {CAPS_CHAR,    NORMAL_CHAR,     CAPS_W_CHAR, NORMAL_W_CHAR}}
         // KEY_A,            {Â, â, Ă, ă, Á, á, À, à, Ả, ả, Ã, ã, Ạ, ạ
@@ -615,16 +615,16 @@ map<Uint32, vector<Uint16>> _codeTable[] = {
     }};
 
 // sắc, huyền, hỏi, ngã, nặng - for Unicode Compound
-Uint16 _unicodeCompoundMark[] = {0x0301, 0x0300, 0x0309, 0x0303, 0x0323};
+Uint16 unicodeCompoundMark[] = {0x0301, 0x0300, 0x0309, 0x0303, 0x0323};
 
 // for quick telex
-map<Uint32, vector<Uint16>> _quickTelex = {
+map<Uint32, vector<Uint16>> quickTelex = {
     {KEY_C, {KEY_C, KEY_H}}, {KEY_G, {KEY_G, KEY_I}}, {KEY_K, {KEY_K, KEY_H}},
     {KEY_N, {KEY_N, KEY_G}}, {KEY_Q, {KEY_Q, KEY_U}}, {KEY_P, {KEY_P, KEY_H}},
     {KEY_T, {KEY_T, KEY_H}}, {KEY_U, {KEY_U, KEY_U}},
 };
 
-map<Uint32, Uint32> _characterMap = {{'a', KEY_A},
+map<Uint32, Uint32> characterMap = {{'a', KEY_A},
                                      {'A', KEY_A | CAPS_MASK},
                                      {'b', KEY_B},
                                      {'B', KEY_B | CAPS_MASK},
@@ -724,8 +724,8 @@ map<Uint32, Uint32> _keyCodeToChar;
 
 void initKeyCodeToChar() {
   _keyCodeToChar.clear();
-  for (std::map<Uint32, Uint32>::iterator it = _characterMap.begin();
-       it != _characterMap.end(); ++it) {
+  for (std::map<Uint32, Uint32>::iterator it = characterMap.begin();
+       it != characterMap.end(); ++it) {
     _keyCodeToChar[it->second] = it->first;
   }
 }

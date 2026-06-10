@@ -25,8 +25,8 @@ static vector<Uint8> _breakCode = {'.', '?', '!'};
 static bool findKeyCode(const Uint32 &charCode, const Uint8 &code, int &j,
                         int &k) {
   // find character which has tone/mark
-  for (map<Uint32, vector<Uint16>>::iterator it = _codeTable[code].begin();
-       it != _codeTable[code].end(); ++it) {
+  for (map<Uint32, vector<Uint16>>::iterator it = codeTable[code].begin();
+       it != codeTable[code].end(); ++it) {
     for (int z = 0; z < it->second.size(); z++) {
       if (charCode == it->second[z]) {
         j = it->first;
@@ -40,7 +40,7 @@ static bool findKeyCode(const Uint32 &charCode, const Uint8 &code, int &j,
 
 static Uint16 getUnicodeCompoundMarkIndex(const Uint16 &mark) {
   for (int i = 0; i < 5; i++) {
-    if (mark == _unicodeCompoundMark[i]) {
+      if (mark == unicodeCompoundMark[i]) {
       return ((i + 1) << 13);
     }
   }
@@ -86,12 +86,12 @@ string convertUtil(const string &sourceString) {
 
       if (findKeyCode(t, convertToolFromCode, j, k)) {
         i += p;
-        target = _codeTable[convertToolToCode][j][k];
+          target = codeTable[convertToolToCode][j][k];
         if ((convertToolToAllCaps || shouldUpperCase) && k % 2 != 0) {
-          target = _codeTable[convertToolToCode][j][k - 1];
+            target = codeTable[convertToolToCode][j][k - 1];
         } else if ((convertToolToAllNonCaps || !shouldUpperCase) &&
                    k % 2 == 0) {
-          target = _codeTable[convertToolToCode][j][k + 1];
+            target = codeTable[convertToolToCode][j][k + 1];
         }
 
         // remove mark/tone
@@ -117,7 +117,7 @@ string convertUtil(const string &sourceString) {
         } else if (convertToolToCode == 3) { // Unicode Compound
           if ((target >> 13) > 0) {
             _temp.push_back(target & 0x1FFF);
-            _temp.push_back(_unicodeCompoundMark[(target >> 13) - 1]);
+              _temp.push_back(unicodeCompoundMark[(target >> 13) - 1]);
           } else {
             _temp.push_back(target);
           }
@@ -131,11 +131,11 @@ string convertUtil(const string &sourceString) {
     // find primary keycode first
     t = (Uint16)data[i];
     if (findKeyCode(t, convertToolFromCode, j, k)) {
-      target = _codeTable[convertToolToCode][j][k];
+        target = codeTable[convertToolToCode][j][k];
       if ((convertToolToAllCaps || shouldUpperCase) && k % 2 != 0) {
-        target = _codeTable[convertToolToCode][j][k - 1];
+          target = codeTable[convertToolToCode][j][k - 1];
       } else if ((convertToolToAllNonCaps || !shouldUpperCase) && k % 2 == 0) {
-        target = _codeTable[convertToolToCode][j][k + 1];
+          target = codeTable[convertToolToCode][j][k + 1];
       }
 
       // remove mark/tone

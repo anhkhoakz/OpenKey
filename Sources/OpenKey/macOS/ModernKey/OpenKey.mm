@@ -299,7 +299,7 @@ extern "C" {
                 _newCharHi = (_newChar >> 13);
                 _newChar &= 0x1FFF;
                 _uniChar[0] = _newChar;
-                _uniChar[1] = _newCharHi > 0 ? (_unicodeCompoundMark[_newCharHi - 1]) : 0;
+                _uniChar[1] = _newCharHi > 0 ? (unicodeCompoundMark[_newCharHi - 1]) : 0;
                 InsertKeyLength(_newCharHi > 0 ? 2 : 1);
                 _newEventDown = CGEventCreateKeyboardEvent(myEventSource, 0, true);
                 _newEventUp = CGEventCreateKeyboardEvent(myEventSource, 0, false);
@@ -450,7 +450,7 @@ extern "C" {
                         _newCharString[_j++] = _newChar;
                         if (_newCharHi > 0) {
                             _newCharSize++;
-                            _newCharString[_j++] = _unicodeCompoundMark[_newCharHi - 1];
+                            _newCharString[_j++] = unicodeCompoundMark[_newCharHi - 1];
                         }
                         
                     }

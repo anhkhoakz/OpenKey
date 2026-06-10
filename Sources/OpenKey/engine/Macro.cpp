@@ -35,20 +35,20 @@ static void convert(const string &str, vector<Uint32> &outData) {
     t = (Uint32)data[i];
 
     // find normal character fist
-    if (_characterMap.find(t) != _characterMap.end()) {
-      outData.push_back(_characterMap[t]);
+      if (characterMap.find(t) != characterMap.end()) {
+          outData.push_back(characterMap[t]);
       continue;
     }
 
     // find character which has tone/mark
-    for (map<Uint32, vector<Uint16>>::iterator it = _codeTable[0].begin();
-         it != _codeTable[0].end(); ++it) {
+      for (map<Uint32, vector<Uint16>>::iterator it = codeTable[0].begin();
+         it != codeTable[0].end(); ++it) {
       kSign = -1;
       k = 0;
       for (int j = 0; j < it->second.size(); j++) {
         if ((Uint16)t == it->second[j]) {
           kSign = 0;
-          outData.push_back(_codeTable[vCodeTable][it->first][k] |
+          outData.push_back(codeTable[vCodeTable][it->first][k] |
                             CHAR_CODE_MASK);
           break;
         } // end if
@@ -140,15 +140,15 @@ static bool modifyCaseUnicode(Uint32 &code, const bool &isUpperCase = true) {
 
   // for unicode character
   for (map<Uint32, vector<Uint16>>::iterator it =
-           _codeTable[vCodeTable].begin();
-       it != _codeTable[vCodeTable].end(); ++it) {
+           codeTable[vCodeTable].begin();
+       it != codeTable[vCodeTable].end(); ++it) {
     for (_kMacro = 0; _kMacro < it->second.size(); _kMacro++) {
       if ((Uint16)code == it->second[_kMacro]) {
         if (_kMacro % 2 == 0 && !isUpperCase)
           _kMacro++;
         else if (_kMacro % 2 != 0 && isUpperCase)
           _kMacro--;
-        code = _codeTable[vCodeTable][it->first][_kMacro] | CHAR_CODE_MASK;
+        code = codeTable[vCodeTable][it->first][_kMacro] | CHAR_CODE_MASK;
         return code != _charBuff;
         ;
       } // end if
@@ -186,7 +186,7 @@ bool findMacro(vector<Uint32> &key, vector<Uint32> &macroContentCode) {
             _kChar = keyCodeToCharacter(macroContentCode[c]);
             if (_kChar != 0) {
               _kChar = toupper(_kChar);
-              macroContentCode[c] = _characterMap[_kChar];
+                macroContentCode[c] = characterMap[_kChar];
               continue;
             }
             if (macroContentCode[c] & CHAR_CODE_MASK) {
