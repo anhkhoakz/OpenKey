@@ -14,15 +14,17 @@ redistribute your new version, it MUST be open source.
 #pragma once
 #include "BaseDialog.h"
 
-class AboutDialog :	public BaseDialog {
+class AboutDialog : public BaseDialog {
 protected:
-	INT_PTR eventProc(HWND hDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);
-	void initDialog();
+  INT_PTR eventProc(HWND hDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);
+  void initDialog();
+
 public:
-	AboutDialog(const HINSTANCE & hInstance, const int & resourceId);
-	~AboutDialog();
-	virtual void fillData() override;
+  AboutDialog(const HINSTANCE &hInstance, const int &resourceId);
+  ~AboutDialog();
+  virtual void fillData() override;
+
 private:
-	HWND hUpdateButton;
-	void onUpdateButton();
+  HWND hUpdateButton;
+  void onUpdateButton();
 };

@@ -12,43 +12,47 @@ You can fork, modify, improve this program. If you
 redistribute your new version, it MUST be open source.
 -----------------------------------------------------------*/
 #pragma once
-#include "stdafx.h"
-#include "MainControlDialog.h"
 #include "AboutDialog.h"
 #include "ConvertToolDialog.h"
 #include "MacroDialog.h"
+#include "MainControlDialog.h"
+#include "stdafx.h"
 
 class BaseDialog;
 class AppDelegate {
 private:
-	HINSTANCE hInstance;
-	BaseDialog* mainDialog = NULL, *aboutDialog = NULL, *macroDialog = NULL, *convertDialog = NULL;
+  HINSTANCE hInstance;
+  BaseDialog *mainDialog = NULL, *aboutDialog = NULL, *macroDialog = NULL,
+             *convertDialog = NULL;
+
 private:
-	bool isDialogMsg(MSG &msg) const;
-	void checkUpdate();
+  bool isDialogMsg(MSG &msg) const;
+  void checkUpdate();
+
 public:
-	AppDelegate();
-	static AppDelegate* getInstance();
-	int run(HINSTANCE hInstance);
-	void createMainDialog();
-	void closeDialog(BaseDialog* dialog);
-public: //event
-	void onInputMethodChangedFromHotKey();
-	void onDefaultConfig();
+  AppDelegate();
+  static AppDelegate *getInstance();
+  int run(HINSTANCE hInstance);
+  void createMainDialog();
+  void closeDialog(BaseDialog *dialog);
 
-	void onToggleVietnamese();
-	void onToggleCheckSpelling();
-	void onToggleUseSmartSwitchKey();
-	void onToggleUseMacro();
+public: // event
+  void onInputMethodChangedFromHotKey();
+  void onDefaultConfig();
 
-	void onMacroTable();
-	void onConvertTool();
-	void onQuickConvert();
+  void onToggleVietnamese();
+  void onToggleCheckSpelling();
+  void onToggleUseSmartSwitchKey();
+  void onToggleUseMacro();
 
-	void onInputType(const int& type);
-	void onTableCode(const int& code);
+  void onMacroTable();
+  void onConvertTool();
+  void onQuickConvert();
 
-	void onControlPanel();
-	void onOpenKeyAbout();
-	void onOpenKeyExit();
+  void onInputType(const int &type);
+  void onTableCode(const int &code);
+
+  void onControlPanel();
+  void onOpenKeyAbout();
+  void onOpenKeyExit();
 };

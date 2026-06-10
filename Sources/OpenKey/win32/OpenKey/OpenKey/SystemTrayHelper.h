@@ -16,14 +16,15 @@ redistribute your new version, it MUST be open source.
 
 class SystemTrayHelper {
 private:
-	static void CALLBACK WaitToCreateFakeWindow(HWND hwnd, UINT uMsg, UINT timerId, DWORD dwTime);
-	static HWND createFakeWindow(const HINSTANCE& hIns);
-	static void createPopupMenu();
+  static void CALLBACK WaitToCreateFakeWindow(HWND hwnd, UINT uMsg,
+                                              UINT timerId, DWORD dwTime);
+  static HWND createFakeWindow(const HINSTANCE &hIns);
+  static void createPopupMenu();
 
-	static void _createSystemTrayIcon(const HINSTANCE& hIns);
+  static void _createSystemTrayIcon(const HINSTANCE &hIns);
+
 public:
-	static void createSystemTrayIcon(const HINSTANCE& hIns);
-	static void updateData();
-	static void removeSystemTray();
+  static void createSystemTrayIcon(const HINSTANCE &hIns);
+  static void updateData();
+  static void removeSystemTray();
 };
-

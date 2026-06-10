@@ -16,14 +16,14 @@ redistribute your new version, it MUST be open source.
 
 class OpenKeyManager {
 public:
-	static unsigned short _lastKeyCode;
-	static vector<LPCTSTR>& getInputType();
-	static vector<LPCTSTR>& getTableCode();
+  static unsigned short _lastKeyCode;
+  static vector<LPCTSTR> &getInputType();
+  static vector<LPCTSTR> &getTableCode();
 
-	static void initEngine();
-	static void freeEngine();
+  static void initEngine();
+  static void freeEngine();
 
-	static bool checkUpdate(string& newVersion);
+  static bool checkUpdate(string &newVersion);
 
-	static void createDesktopShortcut();
+  static void createDesktopShortcut();
 };
