@@ -1,0 +1,55 @@
+/* AppDelegate.m - Permission alert */
+"OpenKey cần bạn cấp quyền để có thể hoạt động!" = "OpenKey cần bạn cấp quyền để có thể hoạt động!";
+"Vui lòng chạy lại ứng dụng sau khi cấp quyền." = "Vui lòng chạy lại ứng dụng sau khi cấp quyền.";
+"Cấp quyền" = "Cấp quyền";
+
+/* AppDelegate.m - Status bar menu */
+"Bật Tiếng Việt" = "Bật Tiếng Việt";
+"Kiểu gõ" = "Kiểu gõ";
+"Unicode dựng sẵn" = "Unicode dựng sẵn";
+"TCVN3 (ABC)" = "TCVN3 (ABC)";
+"VNI Windows" = "VNI Windows";
+"Bảng mã khác" = "Bảng mã khác";
+"Công cụ chuyển mã..." = "Công cụ chuyển mã...";
+"Chuyển mã nhanh" = "Chuyển mã nhanh";
+"Chuyển mã nhanh - [%@" = "Chuyển mã nhanh - [%@]";
+"Bảng điều khiển..." = "Bảng điều khiển...";
+"Gõ tắt..." = "Gõ tắt...";
+"Giới thiệu" = "Giới thiệu";
+"Thoát" = "Thoát";
+"Telex" = "Telex";
+"VNI" = "VNI";
+"Simple Telex 1" = "Simple Telex 1";
+"Simple Telex 2" = "Simple Telex 2";
+"Unicode tổ hợp" = "Unicode tổ hợp";
+"Vietnamese Locale CP 1258" = "Vietnamese Locale CP 1258";
+
+/* ViewController.m - Reset config alert */
+"Bạn có chắc chắn muốn thiết lập lại cấu hình mặc định?" = "Bạn có chắc chắn muốn thiết lập lại cấu hình mặc định?";
+"Đang kiểm tra..." = "Đang kiểm tra...";
+"Kiểm tra bản mới..." = "Kiểm tra bản mới...";
+
+/* ViewController.m + MacroViewController.mm + OpenKeyManager.m - Common buttons */
+"Có" = "Có";
+"Không" = "Không";
+
+/* OpenKeyManager.m - Update messages */
+"OK" = "OK";
+"OpenKey Có phiên bản mới (%@), bạn có muốn cập nhật không?" = "OpenKey Có phiên bản mới (%@), bạn có muốn cập nhật không?";
+"Bạn đang dùng phiên bản mới nhất!" = "Bạn đang dùng phiên bản mới nhất!";
+"Bấm 'Có' để cập nhật OpenKey." = "Bấm 'Có' để cập nhật OpenKey.";
+
+/* MacroViewController.mm - Macro editor */
+"Thêm" = "Thêm";
+"Sửa" = "Sửa";
+"Bạn hãy chọn từ cần xoá!" = "Bạn hãy chọn từ cần xoá!";
+"Bạn hãy nhập từ cần gõ tắt!" = "Bạn hãy nhập từ cần gõ tắt!";
+"Chọn file dữ liệu gõ tắt" = "Chọn file dữ liệu gõ tắt";
+"OpenKeyMacro" = "OpenKeyMacro";
+"Bạn có muốn giữ lại các dữ liệu hiện tại không?" = "Bạn có muốn giữ lại các dữ liệu hiện tại không?";
+"Dữ liệu gõ tắt" = "Dữ liệu gõ tắt";
+"Chọn nơi lưu dữ liệu gõ tắt" = "Chọn nơi lưu dữ liệu gõ tắt";
+"Gõ tắt" = "Gõ tắt";
+
+/* MyTextField.m */
+"Space" = "Space";

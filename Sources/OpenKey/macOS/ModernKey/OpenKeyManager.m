@@ -203,18 +203,17 @@ static CFRunLoopSourceRef runLoopSource;
   NSAlert *alert = [[NSAlert alloc] init];
   [alert setMessageText:(needUpdating
                              ? [NSString stringWithFormat:
-                                             @"OpenKey Có phiên bản mới (%@), "
-                                             @"bạn có muốn cập nhật không?",
+                                             NSLocalizedString(@"OpenKey Có phiên bản mới (%@), bạn có muốn cập nhật không?", nil),
                                              versionString]
-                             : @"Bạn đang dùng phiên bản mới nhất!")];
-  [alert setInformativeText:(needUpdating ? @"Bấm 'Có' để cập nhật OpenKey."
-                                          : @"")];
+                             : NSLocalizedString(@"Bạn đang dùng phiên bản mới nhất!", nil))];
+  [alert setInformativeText:(needUpdating ? NSLocalizedString(@"Bấm 'Có' để cập nhật OpenKey.", nil)
+                                           : @"")];
 
   if (!needUpdating) {
-    [alert addButtonWithTitle:@"OK"];
+    [alert addButtonWithTitle:NSLocalizedString(@"OK", nil)];
   } else {
-    [alert addButtonWithTitle:@"Có"];
-    [alert addButtonWithTitle:@"Không"];
+    [alert addButtonWithTitle:NSLocalizedString(@"Có", nil)];
+    [alert addButtonWithTitle:NSLocalizedString(@"Không", nil)];
   }
   if (parent == nil) {
     [alert.window makeKeyAndOrderFront:nil];
